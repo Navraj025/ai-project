@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific Large Files (Optional depending on if you want to track them)
+# For this repo, we can ignore the local dataset and model since they can be re-generated
+model.pkl
+student_behavior_data.csv
+
+# macOS
+.DS_Store
